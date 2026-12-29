@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Matinee</title><link rel="stylesheet" href="styles.css"></head><body>
+<header id="bar"><nav><button data-view="home" class="on">Now showing</button><button data-view="browse">Browse</button><button data-view="mine">My films</button></nav><form id="search"><input id="q" type="search" placeholder="Search, or paste an Archive link" autocomplete="off" aria-label="Search"></form></header>
+<main id="page">
+<section id="home">
+ <div id="stage"><div id="soft"></div><video id="va" muted playsinline></video><video id="vb" muted playsinline></video><div class="shade"></div>
+  <div id="card"><h1 id="ht">&nbsp;</h1><p id="hm">Finding a film…</p><p id="hd"></p><div class="row"><button class="main" id="hwatch">Watch from the start</button><button id="hjoin">Join it here</button><button id="hsave">Save</button></div></div>
+  <button id="hnext">Something else</button></div>
+ <div id="shelves"></div>
+</section>
+<section id="browse" hidden><div id="filters"><div class="chips" id="genres"></div><div class="chips" id="decades"></div><div class="chips" id="sorts"></div></div><p id="count"></p><div class="grid" id="results"></div><button id="more" hidden>Show more</button></section>
+<section id="mine" hidden></section>
+</main>
+<div id="sheet" hidden><div class="panel" role="dialog" aria-modal="true"></div></div>
+<div id="player" hidden><video id="v" playsinline></video><div id="msg" hidden></div>
+ <div id="minibar"><button id="mpp">Pause</button><button id="mbig">Expand</button><button id="mclose">Close</button></div>
+ <div id="top"><button id="close">Close</button><span id="pt"></span></div>
+ <div id="ctl"><div id="scrub"><div id="buf"></div><div id="done"></div><div id="ticks"></div><div id="tip" hidden><img alt=""><span></span></div></div>
+ <div class="row"><button id="pp">Pause</button><button id="back">−10s</button><button id="fwd">+10s</button><span id="time"></span><span class="gap"></span><button id="mark">Bookmark this moment</button><button id="psave">Save</button><select id="parts" aria-label="Part" hidden></select><select id="qual" aria-label="Quality"></select><select id="subs" aria-label="Subtitles"></select><div id="vol" role="slider" tabindex="0" aria-label="Volume" aria-valuemin="0" aria-valuemax="100" title="Volume. Drag to set, double-click to mute"><i></i><b></b></div><button id="pip">Mini player</button><button id="fs">Full screen</button></div></div></div>
+<div id="pipbar" hidden><span>Playing in the mini player</span><button id="pback">Bring back</button><button id="pstop">Stop</button></div>
+<div id="toast" hidden></div><script src="app.js"></script></body></html>

@@ -1,0 +1,22 @@
+{
+  "backgroundColor" : "#0c0c0d",
+  "category" : "media",
+  "display" : "standalone",
+  "entry" : "index.html",
+  "layout" : "adaptive",
+  "runtime" : "html",
+  "summary" : "Old films from the Internet Archive. Something is always on; save films, bookmark moments and pick up where you left off.",
+  "symbol" : "film",
+  "theme" : "dark",
+  "title" : "Matinee",
+  "version" : 1,
+  "window" : {
+    "close" : "hide",
+    "height" : 820,
+    "minHeight" : 520,
+    "minWidth" : 420,
+    "rememberFrame" : true,
+    "titlebar" : "tall",
+    "width" : 1280
+  }
+}
